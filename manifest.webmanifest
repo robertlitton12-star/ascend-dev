@@ -1,0 +1,1 @@
+{"id": "./ascend-dev", "name": "ASCEND Fitness DEV", "short_name": "ASCEND DEV", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#10161c", "theme_color": "#10161c", "icons": [{"src": "art/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "art/icon-512.png", "sizes": "512x512", "type": "image/png"}]}
