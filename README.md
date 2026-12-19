@@ -1,2 +1,2 @@
-# ASCEND 0.5.0-dev.1
-Upload contents to ascend-dev only. Enable Pages main / root. Separate database and cache. Export original backup before importing into DEV.
+# ASCEND 0.5.0-dev.3
+Upload root files and art/incline-press.webp to ascend-dev only. Existing DEV database retained.

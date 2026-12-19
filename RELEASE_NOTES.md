@@ -1,2 +1,2 @@
-# Immersive DEV preview
-Emerald and gold styling, focused exercise navigation with Classic toggle, rest orb styling, separate DEV identity. Existing artwork retained; new individual themed artwork and anatomy illustrations not yet included.
+# Changes
+Dedicated immersive screen, one generated incline press illustration, compact set logging, inline shared rest timer. Other exercises use clearly labeled placeholders. Classic mode retained.

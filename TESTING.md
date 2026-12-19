@@ -1,2 +1,2 @@
 # Validation
-Node syntax checks passed for all JavaScript files. Browser, Android, storage isolation, offline, camera and workout flow tests pending. Do not distribute as beta.
+JavaScript syntax and archive integrity checked. Android/browser interaction, anatomy review and offline upgrade not verified.
